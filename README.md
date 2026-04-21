@@ -61,10 +61,9 @@ Currently building projects inspired by real YC startups to sharpen my skills ac
 |---|---|---|
 | [🧪 Automated-Unitary](https://github.com/jcmarcelo/automated-unitary) | AI-powered test generator — paste Java code, get JUnit tests automatically | Java, Spring Boot, OpenAI |
 | [🔍 Doc Questions](https://github.com/jcmarcelo/doc-questions) | Upload documents and ask questions using AI — inspired by Danswer (YC) | Java, Spring Boot, OpenAI |
+| [🧪 Mini Tracecat](https://github.com/jcmarcelo/mini-tracecat) | Automated test runner with HTML reports and email notifications — inspired by Tracecat (YC) | Python, pytest, Jinja2 |
 | [🐜 Ant Simulation](https://github.com/jcmarcelo/ant-simulation) | Multithreaded ant colony simulation with Swing GUI and RMI networking | Java, Swing, RMI |
 | [👥 HHRR](https://github.com/jcmarcelo/hhrr-erp) | REST API backend for HR management with Docker support | Java, JAX-RS, MySQL, Docker |
-
----
 
 ## 📊 GitHub Stats
 
