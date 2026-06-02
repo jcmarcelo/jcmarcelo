@@ -65,7 +65,7 @@ I build projects that simulate real-world testing environments — from automate
 | Project | Description | Stack | Status |
 |---|---|---|---|
 | [✈️ Flight Data Control — API Testing](https://github.com/jcmarcelo/flight-data-control-api-testing-framework) | Automated API test suite simulating QA workflows for an aeronautical fleet control system. 45 tests, custom HTML dashboard, CI/CD pipeline | Python · pytest · GitHub Actions | ![CI](https://github.com/jcmarcelo/flight-data-control-api-testing-framework/actions/workflows/ci.yml/badge.svg) |
-| [🌐 Selenium UI Automation Suite](https://github.com/jcmarcelo/selenium-automation-suite) | End-to-end UI test automation using Page Object Model pattern | Python · Selenium · pytest | 🚧 En construcción |
+| [🌐 Selenium UI Automation Suite](https://github.com/jcmarcelo/selenium-automation-suite) | End-to-end UI test automation using Page Object Model pattern | Python · Selenium · pytest | 🚧 In progress |
 | [⚡ Mini Tracecat](https://github.com/jcmarcelo/mini-tracecat) | Automated test runner with HTML reports and email notifications | Python · pytest · Jinja2 | ✅ |
 
 ### Backend & Development
